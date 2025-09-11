@@ -1,0 +1,223 @@
+<html>
+    <html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read More</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/readmore.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">   
+</head>
+
+<body>
+
+
+<!-- Modern Responsive Navbar -->
+<nav class="navbar">
+  <div class="nav-brand">
+    <i class="fas fa-mug-hot"></i> Bubble Bar
+  </div>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+  <label for="nav-toggle" class="nav-toggle-label">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+  <ul class="nav-links">
+    <li><a href="#menu"><i class="fas fa-coffee"></i> Menu</a></li>
+    <li><a href="#about"><i class="fas fa-info-circle"></i> About</a></li>
+    <li><a href="#locations"><i class="fas fa-map-marker-alt"></i> Locations</a></li>
+    <li><a href="mailto:orders@bubblebar.example"><i class="fas fa-envelope"></i> Contact</a></li>
+  </ul>
+</nav>
+
+
+<div class="menu-item">
+<h3>Chocolate Pearl</h3>
+<p class="desc">Chocolate milk blended with tapioca pearls—rich, indulgent, and fun!</p>
+<div class="price">Regular (500ml): LKR 600<br>Large (700ml): LKR 800</div>
+</div>
+
+
+<div class="menu-item">
+<h3>Classic Milk Tea</h3>
+<p class="desc">Rich black tea blended with creamy milk and chewy tapioca pearls. A timeless favorite!</p>
+<div class="price">Regular (500ml): LKR 400<br>Large (700ml): LKR 600</div>
+</div>
+
+
+<div class="menu-item">
+<h3>Brown Sugar Boba</h3>
+<p class="desc">Golden brown sugar syrup swirled with fresh milk and boba for that caramelized sweetness.</p>
+<div class="price">Regular (500ml): LKR 450<br>Large (700ml): LKR 700</div>
+</div>
+
+
+<div class="menu-item">
+<h3>Lychee Love</h3>
+<p class="desc">Fragrant lychee fruit tea with chewy pearls. Sweet, floral, and super refreshing.</p>
+<div class="price">Regular (500ml): LKR 600<br>Large (700ml): LKR 900</div>
+</div>
+</div>
+</section>
+
+
+<section id="about" class="card">
+<h2>Menu Guide & Explanations</h2>
+<div class="explain" style="margin-top:12px">
+<div class="panel">
+<h3>Why These Drinks?</h3>
+<p class="muted">Our featured menu mixes fruity, creamy, and classic flavors to appeal to a wide range of tastes. Each drink is balanced to highlight the tea base while showcasing complementary flavors and textures.</p>
+
+
+<h4>Customization Options</h4>
+<ul>
+<li>Sweetness: 0% / 25% / 50% / 75% / 100%</li>
+<li>Ice: No Ice / Less / Regular / Extra</li>
+<li>Toppings: Tapioca Pearls, Popping Boba, Grass Jelly, Pudding, Aloe Vera</li>
+<li>Milk choices: Whole Milk / Skim / Oat / Almond</li>
+</ul>
+
+
+<h4>Serving Tips</h4>
+<p class="muted">We recommend trying a 500ml if you're sampling for the first time — it gives the perfect balance of flavor and texture. For sharing or extra thirst, choose the 700ml large size.</p>
+</div>
+
+
+<div class="panel">
+<h3>Nutritional & Allergen Notes</h3>
+<p class="muted">Most drinks contain dairy and added sugar. Tapioca pearls are made from cassava starch—gluten-free but high in carbs. Ask our staff about low-sugar options and dairy-free alternatives. We also offer fruit-forward teas with no milk for lighter choices.</p>
+
+
+<h3>Price Summary</h3>
+<table class="price-table" style="margin-top:8px">
+<tr><td>Strawberry Bliss</td><td style="text-align:right">R: LKR 550 / L: LKR 750</td></tr>
+<tr><td>Citrus Splash</td><td style="text-align:right">R: LKR 550 / L: LKR 750</td></tr>
+<tr><td>Chocolate Pearl</td><td style="text-align:right">R: LKR 600 / L: LKR 800</td></tr>
+<tr><td>Classic Milk Tea</td><td style="text-align:right">R: LKR 400 / L: LKR 600</td></tr>
+<tr><td>Brown Sugar Boba</td><td style="text-align:right">R: LKR 450 / L: LKR 700</td></tr>
+<tr><td>Lychee Love</td><td style="text-align:right">R: LKR 600 / L: LKR 900</td></tr>
+</table>
+</div>
+</div>
+</section>
+
+
+<section id="locations" class="card">
+<h2>Order & Visit</h2>
+<p class="muted">We offer pickup and walk-in service at our stores. Delivery available through partner platforms (subject to availability). For bulk or event orders, contact us at <strong>orders@bubblebar.example</strong> or call +94 77 123 4567.</p>
+
+
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+<div class="panel" style="flex:1;min-width:220px">Colombo — Main Street<br><small class="muted">Open 9am — 10pm</small></div>
+<div class="panel" style="flex:1;min-width:220px">Kandy — Lakeview Mall<br><small class="muted">Open 10am — 9pm</small></div>
+<div class="panel" style="flex:1;min-width:220px">Galle — Seaside Plaza<br><small class="muted">Open 10am — 8pm</small></div>
+</div>
+</section>
+
+
+</main>
+
+
+<div class="footer">&copy; <span id="yr"></span> Bubble Bar — Freshly brewed, joyfully shared.</div>
+</div>
+
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
+
+<style>
+/* Modern Responsive Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 0.8rem 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.nav-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #7c3aed;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+}
+
+.nav-links li a:hover {
+  color: #7c3aed;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+.nav-toggle-label {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 0.3em;
+}
+
+.nav-toggle-label span {
+  width: 28px;
+  height: 3px;
+  background: #7c3aed;
+  border-radius: 2px;
+  display: block;
+  transition: all 0.3s;
+}
+
+/* Responsive Styles */
+@media (max-width: 800px) {
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #fff;
+    flex-direction: column;
+    width: 180px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    transform: translateX(100%);
+    transition: transform 0.3s;
+    padding: 1rem 0;
+  }
+  .nav-links li {
+    margin: 0.5em 0;
+    text-align: right;
+    padding: 0 1.5em;
+  }
+  .nav-toggle:checked + .nav-toggle-label + .nav-links {
+    transform: translateX(0);
+  }
+  .nav-toggle-label {
+    display: flex;
+  }
+}
+</style>
